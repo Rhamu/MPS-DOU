@@ -1,0 +1,19 @@
+bash# Clone o repositório recém-criado
+git clone https://github.com/SEU_USUARIO/dou-previdencia.git
+cd dou-previdencia
+
+# Crie as pastas necessárias
+mkdir -p .github/workflows planilhas
+
+# Copie os arquivos baixados para as posições certas:
+# busca_dou_previdencia.py  → raiz do projeto
+# .github/workflows/busca_dou.yml → dentro da pasta .github/workflows/
+# README.md e .gitignore   → raiz do projeto
+
+# Adicione um arquivo vazio para o Git rastrear a pasta planilhas/
+touch planilhas/.gitkeep
+
+# Commit e push
+git add .
+git commit -m "Configuração inicial - busca DOU Previdência"
+git push
